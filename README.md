@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HireFlow — Job Portal Management System
 
 A polished frontend dashboard for a job portal management system, built for a college DBMS project demonstration. The app uses realistic local mock data and browser-only demo interactions. It does not include a backend, database, or API, and is organized so a Django/MySQL backend can be added later.
@@ -31,3 +32,7 @@ Vite prints the development URL in the terminal. By default it is **http://local
 ## Demo interactions
 
 Use the sidebar to switch pages. Search filters visible records; the Jobs page has category and location filters, and Applications has status filters. Notification and profile menus open from the top bar. Job details include a demo apply action. Forms, invite actions, export actions, and settings use frontend-only confirmations.
+=======
+# HireFlow
+Job Portal Management System
+>>>>>>> fb89ee0b762009eeea84d6a0fd3cc99da161214c
