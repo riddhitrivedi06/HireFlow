@@ -1,30 +1,72 @@
 import { useState } from 'react'
 import { ArrowLeft, Eye, EyeOff, Layers2, LockKeyhole, Mail, UserRound } from 'lucide-react'
+import { useAuth } from '../context/AuthContext'
 
-function AuthBrand(){return <a className="auth-brand" href="/" aria-label="HireFlow home"><span><Layers2 size={20}/></span><b>hireflow<span>.</span></b></a>}
-function PasswordField({id,label,value,onChange,autoComplete,show,setShow,minLength}){return <label className="auth-field" htmlFor={id}><span>{label}</span><div className="auth-input-wrap"><LockKeyhole size={16}/><input id={id} name={id} type={show?'text':'password'} value={value} onChange={onChange} autoComplete={autoComplete} minLength={minLength} required/><button className="password-toggle" type="button" onClick={()=>setShow(!show)} aria-label={show?'Hide password':'Show password'}>{show?<EyeOff size={17}/>:<Eye size={17}/>}</button></div></label>}
-
-export function LoginPage(){const [email,setEmail]=useState(''),[password,setPassword]=useState(''),[remember,setRemember]=useState(false),[showPassword,setShowPassword]=useState(false),[message,setMessage]=useState('')
-  function submit(event){event.preventDefault();setMessage('');if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){setMessage('Enter a valid email address.');return}if(!password){setMessage('Enter your password to continue.');return}setMessage('Login is not connected yet. Your details were validated in this browser; no request was sent.')}
-  return <main className="auth-page"><div className="auth-aside"><AuthBrand/><div><span className="marketing-kicker">A clearer path forward</span><h1>Your next opportunity is closer than you think.</h1><p>Bring your job search into focus and keep every next step in view.</p></div><a className="auth-back-link" href="/"><ArrowLeft size={15}/> Back to HireFlow</a></div><section className="auth-main"><div className="auth-card"><AuthBrand/><span className="auth-eyebrow">WELCOME BACK</span><h2>Log in to HireFlow</h2><p className="auth-intro">Pick up where your next opportunity begins.</p><form onSubmit={submit} noValidate>
-    <label className="auth-field" htmlFor="login-email"><span>Email address</span><div className="auth-input-wrap"><Mail size={16}/><input id="login-email" name="email" type="email" value={email} onChange={e=>{setEmail(e.target.value);setMessage('')}} autoComplete="email" placeholder="you@example.com" required/></div></label>
-    <PasswordField id="login-password" label="Password" value={password} onChange={e=>{setPassword(e.target.value);setMessage('')}} autoComplete="current-password" show={showPassword} setShow={setShowPassword}/>
-    <div className="auth-options"><label className="remember-option"><input type="checkbox" checked={remember} onChange={e=>setRemember(e.target.checked)}/><span>Remember me</span></label><button type="button" className="auth-link-button" onClick={()=>setMessage('Password reset will be available when account services are connected. No email was sent.')}>Forgot password?</button></div>
-    {message&&<div className="auth-message" role="status">{message}</div>}
-    <button className="auth-submit" type="submit">Log in</button>
-  </form><p className="auth-switch">Don’t have an account? <a href="/signup">Sign up</a></p><p className="auth-footnote">Frontend preview · Authentication is not connected</p></div></section></main>
+function AuthBrand() {
+  return <a className="auth-brand" href="/" aria-label="HireFlow home"><span><Layers2 size={20} /></span><b>HireFlow<span>.</span></b></a>
 }
 
-export function SignupPage(){const [name,setName]=useState(''),[email,setEmail]=useState(''),[password,setPassword]=useState(''),[confirm,setConfirm]=useState(''),[role,setRole]=useState('Job Seeker'),[terms,setTerms]=useState(false),[showPassword,setShowPassword]=useState(false),[showConfirm,setShowConfirm]=useState(false),[message,setMessage]=useState('')
-  function submit(event){event.preventDefault();setMessage('');if(name.trim().length<2){setMessage('Enter your full name to continue.');return}if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){setMessage('Enter a valid email address.');return}if(password.length<8||!/[A-Za-z]/.test(password)||!/[0-9]/.test(password)){setMessage('Use at least 8 characters, including a letter and a number.');return}if(password!==confirm){setMessage('Your passwords do not match.');return}if(!terms){setMessage('Please accept the Terms & Conditions to continue.');return}setMessage(`Your details look good for a ${role.toLowerCase()} account. Account creation is not connected yet, so no account was created.`)}
-  return <main className="auth-page signup-page"><div className="auth-aside"><AuthBrand/><div><span className="marketing-kicker">Make your next move</span><h1>Good work starts with the right connection.</h1><p>Create your HireFlow profile and bring your career goals into focus.</p></div><a className="auth-back-link" href="/"><ArrowLeft size={15}/> Back to HireFlow</a></div><section className="auth-main"><div className="auth-card"><AuthBrand/><span className="auth-eyebrow">GET STARTED</span><h2>Create your account</h2><p className="auth-intro">A few details, then you’re ready to explore.</p><form onSubmit={submit} noValidate>
-    <label className="auth-field" htmlFor="signup-name"><span>Full name</span><div className="auth-input-wrap"><UserRound size={16}/><input id="signup-name" name="name" value={name} onChange={e=>{setName(e.target.value);setMessage('')}} autoComplete="name" placeholder="Your name" required/></div></label>
-    <label className="auth-field" htmlFor="signup-email"><span>Email address</span><div className="auth-input-wrap"><Mail size={16}/><input id="signup-email" name="email" type="email" value={email} onChange={e=>{setEmail(e.target.value);setMessage('')}} autoComplete="email" placeholder="you@example.com" required/></div></label>
-    <PasswordField id="signup-password" label="Password" value={password} onChange={e=>{setPassword(e.target.value);setMessage('')}} autoComplete="new-password" show={showPassword} setShow={setShowPassword} minLength={8}/>
-    <PasswordField id="signup-confirm" label="Confirm password" value={confirm} onChange={e=>{setConfirm(e.target.value);setMessage('')}} autoComplete="new-password" show={showConfirm} setShow={setShowConfirm}/>
-    <label className="auth-field" htmlFor="signup-role"><span>Account type</span><select id="signup-role" value={role} onChange={e=>setRole(e.target.value)}><option>Job Seeker</option><option>Recruiter</option></select></label>
-    <label className="remember-option terms-option"><input type="checkbox" checked={terms} onChange={e=>{setTerms(e.target.checked);setMessage('')}}/><span>I agree to the <a href="#terms" onClick={e=>{e.preventDefault();setMessage('Terms & Conditions will be available before account creation is enabled.')}}>Terms &amp; Conditions</a></span></label>
-    {message&&<div className="auth-message" role="status">{message}</div>}
-    <button className="auth-submit" type="submit">Create account</button>
-  </form><p className="auth-switch">Already have an account? <a href="/login">Log in</a></p><p className="auth-footnote">Frontend preview · Account creation is not connected</p></div></section></main>
+function PasswordField({ id, label, value, onChange, autoComplete, show, setShow, minLength }) {
+  return <div className="auth-field"><label htmlFor={id}>{label}</label><div className="auth-input-wrap"><LockKeyhole size={16} /><input id={id} name={id} type={show ? 'text' : 'password'} value={value} onChange={onChange} autoComplete={autoComplete} minLength={minLength} required /><button className="password-toggle" type="button" onClick={() => setShow(!show)} aria-label={show ? 'Hide password' : 'Show password'}>{show ? <EyeOff size={17} /> : <Eye size={17} />}</button></div></div>
+}
+
+function validEmail(value) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) }
+
+function AuthLayout({ children, signup = false }) {
+  return <main className={`auth-page ${signup ? 'signup-page' : ''}`}><div className="auth-aside"><AuthBrand /><div><span className="marketing-kicker">{signup ? 'Make your next move' : 'A clearer path forward'}</span><h1>{signup ? 'Good work starts with the right connection.' : 'Your next opportunity is closer than you think.'}</h1><p>{signup ? 'Create your HireFlow profile and bring your career goals into focus.' : 'Bring your job search into focus and keep every next step in view.'}</p></div><a className="auth-back-link" href="/"><ArrowLeft size={15} /> Back to HireFlow</a></div><section className="auth-main"><div className="auth-card"><AuthBrand />{children}</div></section></main>
+}
+
+export function LoginPage() {
+  const { signIn, loading } = useAuth()
+  const [email, setEmail] = useState(''), [password, setPassword] = useState(''), [remember, setRemember] = useState(false), [show, setShow] = useState(false), [message, setMessage] = useState(''), [pending, setPending] = useState(false)
+  async function submit(event) {
+    event.preventDefault(); setMessage('')
+    if (!validEmail(email)) return setMessage('Enter a valid email address.')
+    if (!password) return setMessage('Enter your password to continue.')
+    setPending(true)
+    try {
+      const { error } = await signIn({ email: email.trim(), password, remember })
+      if (error) throw error
+      window.location.replace('/dashboard')
+    } catch (error) { setMessage(error?.message || 'We couldn’t log you in. Please try again.') }
+    finally { setPending(false) }
+  }
+  return <AuthLayout><span className="auth-eyebrow">WELCOME BACK</span><h2>Log in to HireFlow</h2><p className="auth-intro">Pick up where your next opportunity begins.</p><form onSubmit={submit} noValidate>
+    <div className="auth-field"><label htmlFor="login-email">Email address</label><div className="auth-input-wrap"><Mail size={16} /><input id="login-email" type="email" value={email} onChange={e => { setEmail(e.target.value); setMessage('') }} autoComplete="email" placeholder="you@example.com" required /></div></div>
+    <PasswordField id="login-password" label="Password" value={password} onChange={e => { setPassword(e.target.value); setMessage('') }} autoComplete="current-password" show={show} setShow={setShow} />
+    <div className="auth-options"><label className="remember-option"><input type="checkbox" checked={remember} onChange={e => setRemember(e.target.checked)} /><span>Remember me</span></label><button type="button" className="auth-link-button" onClick={() => setMessage('Enter your email and password to continue with your demo account.')}>Forgot password?</button></div>
+    {message && <div className="auth-message" role="alert">{message}</div>}
+    <button className="auth-submit" type="submit" disabled={pending || loading}>{pending ? 'Logging in…' : 'Log in'}</button>
+  </form><p className="auth-switch">Don’t have an account? <a href="/signup">Sign up</a></p></AuthLayout>
+}
+
+export function SignupPage() {
+  const { signUp, loading } = useAuth()
+  const [name, setName] = useState(''), [email, setEmail] = useState(''), [password, setPassword] = useState(''), [confirm, setConfirm] = useState(''), [role, setRole] = useState('job_seeker'), [terms, setTerms] = useState(false), [show, setShow] = useState(false), [showConfirm, setShowConfirm] = useState(false), [message, setMessage] = useState(''), [pending, setPending] = useState(false)
+  async function submit(event) {
+    event.preventDefault(); setMessage('')
+    if (name.trim().length < 2) return setMessage('Enter your full name to continue.')
+    if (!validEmail(email)) return setMessage('Enter a valid email address.')
+    if (password.length < 8) return setMessage('Your password must contain at least 8 characters.')
+    if (password !== confirm) return setMessage('Your passwords do not match.')
+    if (!['job_seeker', 'recruiter'].includes(role)) return setMessage('Choose an account type to continue.')
+    if (!terms) return setMessage('Please accept the Terms & Conditions to continue.')
+    setPending(true)
+    try {
+      const { error } = await signUp({ fullName: name, email: email.trim(), password, role })
+      if (error) throw error
+      window.location.replace('/dashboard')
+    } catch (error) { setMessage(error?.message || 'We couldn’t create your account. Please try again.') }
+    finally { setPending(false) }
+  }
+  return <AuthLayout signup><span className="auth-eyebrow">GET STARTED</span><h2>Create your account</h2><p className="auth-intro">A few details, then you’re ready to explore.</p><form onSubmit={submit} noValidate>
+    <div className="auth-field"><label htmlFor="signup-name">Full name</label><div className="auth-input-wrap"><UserRound size={16} /><input id="signup-name" value={name} onChange={e => { setName(e.target.value); setMessage('') }} autoComplete="name" placeholder="Your name" required /></div></div>
+    <div className="auth-field"><label htmlFor="signup-email">Email address</label><div className="auth-input-wrap"><Mail size={16} /><input id="signup-email" type="email" value={email} onChange={e => { setEmail(e.target.value); setMessage('') }} autoComplete="email" placeholder="you@example.com" required /></div></div>
+    <PasswordField id="signup-password" label="Password" value={password} onChange={e => { setPassword(e.target.value); setMessage('') }} autoComplete="new-password" show={show} setShow={setShow} minLength={8} />
+    <PasswordField id="signup-confirm" label="Confirm password" value={confirm} onChange={e => { setConfirm(e.target.value); setMessage('') }} autoComplete="new-password" show={showConfirm} setShow={setShowConfirm} />
+    <div className="auth-field"><label htmlFor="signup-role">Account type</label><select id="signup-role" value={role} onChange={e => setRole(e.target.value)}><option value="job_seeker">Job Seeker</option><option value="recruiter">Recruiter</option></select></div>
+    <label className="remember-option terms-option"><input type="checkbox" checked={terms} onChange={e => { setTerms(e.target.checked); setMessage('') }} /><span>I agree to the Terms &amp; Conditions</span></label>
+    {message && <div className="auth-message" role="alert">{message}</div>}
+    <button className="auth-submit" type="submit" disabled={pending || loading}>{pending ? 'Creating account…' : 'Create account'}</button>
+  </form><p className="auth-switch">Already have an account? <a href="/login">Log in</a></p></AuthLayout>
 }

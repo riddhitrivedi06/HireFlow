@@ -1,5 +1,3 @@
-import { seedDataEnabled } from '../config/api'
-
 const seedJobs = [
   { title: 'Senior Product Designer', company: 'Layers', logo: 'L', color: 'violet', location: 'San Francisco, CA', type: 'Full-time', category: 'Design', salary: '$140k – $180k', applicants: 48, status: 'Active', posted: '2h ago' },
   { title: 'Frontend Engineer', company: 'Linear', logo: '◒', color: 'indigo', location: 'Remote', type: 'Full-time', category: 'Engineering', salary: '$130k – $165k', applicants: 36, status: 'Active', posted: '5h ago' },
@@ -40,9 +38,9 @@ const seedApplications = [
 ]
 const seedMonthly = [{month:'May',apps:240,hires:32},{month:'Jun',apps:310,hires:45},{month:'Jul',apps:280,hires:39},{month:'Aug',apps:390,hires:58},{month:'Sep',apps:340,hires:49},{month:'Oct',apps:460,hires:72},{month:'Nov',apps:410,hires:64},{month:'Dec',apps:520,hires:86}]
 
-export const jobs = seedDataEnabled ? seedJobs : []
-export const candidates = seedDataEnabled ? seedCandidates : []
-export const companies = seedDataEnabled ? seedCompanies : []
-export const recruiters = seedDataEnabled ? seedRecruiters : []
-export const applications = seedDataEnabled ? seedApplications : []
-export const monthly = seedDataEnabled ? seedMonthly : []
+export const jobs = seedJobs
+export const candidates = seedCandidates
+export const companies = seedCompanies
+export const recruiters = seedRecruiters
+export const applications = seedApplications
+export const monthly = seedMonthly

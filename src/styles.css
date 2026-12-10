@@ -7,6 +7,73 @@
 .not-found{min-height:62vh;display:grid;align-content:center;justify-items:start;gap:12px;max-width:560px;margin:auto}.not-found>span{font-size:14px;letter-spacing:3px;color:var(--purple);font-weight:700}.not-found h1{font:700 32px Manrope,sans-serif;margin:0}.not-found p{color:var(--muted);margin:0 0 12px}.not-found>div{display:flex;gap:10px}.mode-note{position:fixed;bottom:10px;right:16px;color:#a8a2ba;background:#151321;border:1px solid #30284b;padding:8px 12px;border-radius:8px;font-size:11px;max-width:calc(100vw - 32px)}.chart-loading{min-height:280px;display:grid;place-items:center;color:var(--muted)}
 .backend-mode .stats-grid,.backend-mode .analytics-grid,.backend-mode .report-kpis,.backend-mode .pipeline-stats,.backend-mode .report-summary{display:none}
 .api-error{padding:12px 14px;margin:0 0 18px;background:#321b23;border:1px solid #74404d;border-radius:9px;color:#ffc3cb;font-size:12px}
+.hero-job-search{max-width:530px;min-height:58px;margin-top:24px;padding:6px 7px 6px 17px;display:flex;align-items:center;gap:11px;border:1px solid #373343;border-radius:12px;background:#141620;color:#a99bf1;box-shadow:0 10px 32px #0004}.hero-job-search:focus-within{border-color:#9680ea;box-shadow:0 0 0 3px #9b8afb20}.hero-job-search input{min-width:0;flex:1;border:0;outline:0;background:transparent;color:#f1effa;font-size:12px}.hero-job-search input::placeholder{color:#777c8b}.hero-job-search button{height:44px;padding:0 14px;display:flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:8px;background:linear-gradient(135deg,#aa98ff,#8972e8);color:#171323;font-weight:700;font-size:11px;white-space:nowrap}.hero-job-search button:hover{filter:brightness(1.1)}.hero-copy .hero-search-error{margin:8px 0 0;color:#ffc3cb;font-size:11px}.journey-section{padding:80px 28px 90px;background:radial-gradient(ellipse at 50% 15%,#6450a51c,transparent 59%),#0c0e15}.journey-section .marketing-section-heading{margin-bottom:39px}.journey-grid{position:relative;max-width:1124px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.journey-card{position:relative;z-index:1;min-height:190px;padding:22px 20px;border:1px solid #2a2c39;border-radius:14px;background:linear-gradient(150deg,#171a24,#12141c);box-shadow:0 12px 28px #0002}.journey-icon{width:47px;height:47px;display:grid;place-items:center;border:1px solid #57467c;border-radius:50%;background:#252039;color:#bbaaff}.journey-tone-1{border-color:#385d79;background:#1b2b38;color:#97d5f2}.journey-tone-2{border-color:#386458;background:#1b302b;color:#90e0c2}.journey-tone-3{border-color:#69513c;background:#30271f;color:#f4c78f}.journey-number{position:absolute;left:55px;top:54px;min-width:25px;height:25px;display:grid;place-items:center;border:2px solid #0c0e15;border-radius:50%;background:#8e79e9;color:white;font:700 9px Manrope,sans-serif}.journey-card h3{margin:17px 0 7px;font:650 14px Manrope,sans-serif;color:#efedf7}.journey-card p{max-width:280px;margin:0;color:#9da1af;font-size:11px;line-height:1.7}
+@media(max-width:900px){.journey-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-section{padding:70px 24px}}
+@media(max-width:650px){.hero-job-search{min-height:53px;padding-left:12px;gap:7px}.hero-job-search input{font-size:10px}.hero-job-search button{height:40px;padding:0 10px;font-size:9px}.journey-section{padding:62px 18px}.journey-section .marketing-section-heading{margin-bottom:27px}.journey-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.journey-card{min-height:188px;padding:16px 13px}.journey-icon{width:41px;height:41px}.journey-number{left:46px;top:48px;width:22px;min-width:22px;height:22px;font-size:8px}.journey-card h3{font-size:11px;margin-top:15px}.journey-card p{font-size:9px;line-height:1.6}}
+@media(max-width:390px){.hero-job-search{padding-left:9px;gap:5px}.hero-job-search button{padding:0 8px}.hero-job-search button svg{display:none}.journey-grid{grid-template-columns:1fr}.journey-card{min-height:0;padding:15px 14px 16px}.journey-card h3{margin-top:12px}}
+
+/* Compact landing-page hierarchy and interactive process flow */
+.marketing-hero{min-height:0;padding:64px 48px 60px;gap:34px}
+.hero-copy h1.hero-heading{display:grid;gap:7px;margin:15px 0 11px;font-size:clamp(37px,4.2vw,52px);line-height:1.08;letter-spacing:-2.1px}
+.hero-heading-main{display:block;color:#f4f3f9!important;font-family:Manrope,sans-serif;font-size:inherit;font-weight:800;line-height:1.08;letter-spacing:inherit}
+.hero-heading-support{display:block;color:#b5a4ff!important;font:500 clamp(17px,2vw,22px)/1.4 'DM Sans',sans-serif;letter-spacing:-.35px}
+.hero-copy .hero-description{max-width:480px;margin:0;color:#a4a8b7;font-size:13px;line-height:1.65}
+.hero-job-search{margin-top:17px}
+.hero-actions{margin-top:17px}
+.hero-points{margin-top:17px}
+.hero-visual{height:375px}
+.marketing-features{padding:59px 30px 65px}
+.marketing-section-heading{margin-bottom:30px}
+.marketing-section-heading h2,.how-copy h2,.marketing-cta h2{margin-top:11px;margin-bottom:8px}
+.journey-section{padding:60px 26px 66px}
+.journey-section .marketing-section-heading{margin-bottom:30px}
+.journey-card{min-height:168px;padding:18px 18px}
+.journey-icon{width:43px;height:43px}
+.journey-card h3{margin-top:13px}
+.marketing-how{padding:66px 30px 68px;gap:46px;grid-template-columns:.82fr 1.18fr}
+.how-copy h2{font-size:clamp(25px,2.7vw,34px)}
+.how-copy>p{margin-top:8px;line-height:1.65}
+.marketing-text-link{margin-top:10px}
+.flow-experience{min-width:0}
+.flow-cards{--flow-progress:0;position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;isolation:isolate}
+.flow-cards:before{content:"";position:absolute;z-index:-1;top:37px;left:12.5%;right:12.5%;border-top:2px dashed #48435d}
+.flow-progress{position:absolute;z-index:-1;top:36px;left:12.5%;width:75%;height:3px;border-radius:3px;background:linear-gradient(90deg,#8e79e9,#78cbb5);transform:scaleX(var(--flow-progress));transform-origin:left center;transition:transform .4s ease}
+.flow-card{min-width:0;min-height:166px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;color:#e9e8f0;background:linear-gradient(155deg,#171923,#14161e);border:1px solid #2b2d39;border-radius:13px;box-shadow:0 8px 20px #0002;cursor:pointer;transition:color .2s,transform .2s,border-color .2s,box-shadow .2s}
+.marketing-how.is-visible .flow-card{animation:flow-card-in .48s ease both;animation-delay:calc(var(--step-index,0) * 80ms)}
+.flow-card:hover{color:#fff;transform:translateY(-3px);border-color:#5b5076;box-shadow:0 12px 23px #0004}
+.flow-card.active{border-color:#7666ab;box-shadow:0 0 0 1px #8b79d52a,0 10px 24px #0003}
+.flow-node{width:51px;height:51px;display:grid;place-items:center;border:1px solid #454052;border-radius:50%;background:#171923;color:#aaa0d4;box-shadow:0 0 0 5px #10121a;transition:background .2s,border-color .2s,color .2s,box-shadow .2s}
+.flow-card.active .flow-node{color:#171323;background:#b3a2ff;border-color:#c1b5f6;box-shadow:0 0 0 5px #10121a,0 0 0 7px #927eea45}
+.flow-step-label{color:#9c91c9;font-size:8px;font-weight:700;letter-spacing:.13em}
+.flow-card strong{max-width:145px;font:650 11px/1.4 Manrope,sans-serif}
+.flow-card small{max-width:152px;color:#969aa8;font-size:9px;line-height:1.5}
+.flow-detail{min-height:105px;padding:17px 16px;display:grid;grid-template-columns:35px minmax(0,1fr) 30px;align-items:center;gap:12px;border:1px solid #302d3c;border-radius:13px;background:linear-gradient(120deg,#191a25,#14161e);box-shadow:0 10px 28px #0002;animation:step-detail-in .25s ease both}
+.flow-detail-number{width:33px;height:33px;display:grid;place-items:center;border-radius:10px;background:#29233b;color:#c0b1ff;font:700 10px Manrope,sans-serif}
+.flow-detail h3{margin:0 0 5px;color:#eeeef5;font:650 12px Manrope,sans-serif}
+.flow-detail p{margin:0;color:#a0a3b0;font-size:10px;line-height:1.6}
+.flow-detail>a{width:28px;height:28px;display:grid;place-items:center;color:#b6a5ff;border-radius:8px;transition:background .2s,transform .2s}
+.flow-detail>a:hover{background:#29243b;transform:translateX(2px)}
+.marketing-cta{min-height:155px;padding:28px 35px;margin-bottom:60px}
+.marketing-cta h2{font-size:25px}
+.marketing-footer{padding:29px 38px 16px;gap:28px}
+.feature-card,.journey-card{transition:transform .22s,border-color .22s,box-shadow .22s}
+.feature-card:hover,.journey-card:hover{transform:translateY(-3px);box-shadow:0 12px 25px #0003}
+.marketing-button,.hero-job-search button{transition:transform .18s ease,filter .18s ease,box-shadow .18s ease}
+.marketing-button:hover,.hero-job-search button:hover{transform:translateY(-2px)}
+.marketing-nav a:focus-visible,.marketing-footer a:focus-visible,.feature-card a:focus-visible,.flow-detail a:focus-visible{outline:2px solid #b9a7ff;outline-offset:3px;border-radius:4px}
+.flow-card:focus-visible{outline:2px solid #b9a7ff;outline-offset:3px}
+[data-reveal]{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease;transition-delay:calc(var(--reveal-order,0) * 65ms)}
+[data-reveal].is-visible,[data-reveal]:focus-within{opacity:1;transform:translateY(0)}
+.journey-card[data-reveal],.feature-card[data-reveal]{transition-delay:calc(var(--reveal-order,0) * 65ms)}
+.hero-copy>.marketing-kicker,.hero-heading-main,.hero-heading-support,.hero-description,.hero-job-search,.hero-copy>.hero-actions,.hero-copy>.hero-points,.hero-visual{animation:hero-arrive .55s ease both}
+.hero-copy>.marketing-kicker{animation-delay:.04s}.hero-heading-main{animation-delay:.1s}.hero-heading-support{animation-delay:.17s}.hero-description{animation-delay:.23s}.hero-job-search{animation-delay:.29s}.hero-copy>.hero-actions{animation-delay:.35s}.hero-copy>.hero-points{animation-delay:.4s}.hero-visual{animation-delay:.13s}
+@keyframes hero-arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes flow-card-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes step-detail-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.marketing-hero{padding:55px 30px;gap:22px}.hero-visual{height:350px}.marketing-how{grid-template-columns:1fr;gap:25px}.flow-cards{max-width:none}.flow-card{min-height:148px}.journey-section{padding-top:53px;padding-bottom:58px}.marketing-features{padding-top:53px;padding-bottom:57px}.marketing-footer{padding-left:28px;padding-right:28px}}
+@media(max-width:650px){.marketing-hero{padding:43px 22px 45px;gap:16px}.hero-copy h1.hero-heading{font-size:clamp(34px,9.2vw,45px);letter-spacing:-1.7px;gap:5px;margin:12px 0 9px}.hero-heading-support{font-size:17px;line-height:1.36}.desktop-break{display:none}.hero-copy .hero-description{font-size:11px}.hero-job-search{margin-top:14px}.hero-actions{margin-top:14px}.hero-points{margin-top:13px}.hero-visual{height:315px}.marketing-features{padding:48px 17px 52px}.marketing-section-heading{margin-bottom:25px}.marketing-section-heading h2,.how-copy h2{font-size:25px}.marketing-section-heading>p{font-size:10px}.journey-section{padding:47px 17px 52px}.journey-section .marketing-section-heading{margin-bottom:23px}.journey-card{min-height:154px;padding:14px 12px}.journey-card p{font-size:9px}.marketing-how{padding:51px 19px 53px;gap:22px}.how-copy h2{margin-top:9px}.flow-cards{grid-template-columns:1fr;gap:7px;padding:0}.flow-cards:before{top:29px;bottom:29px;left:32px;right:auto;border-top:0;border-left:2px dashed #48435d}.flow-progress{top:29px;left:31px;width:3px;height:calc(100% - 58px);transform:scaleY(var(--flow-progress));transform-origin:top center;transition:transform .4s ease}.flow-card{min-height:74px;padding:8px 11px;display:grid;grid-template-columns:50px minmax(0,1fr);grid-template-rows:auto auto;align-items:center;justify-items:start;gap:2px 10px;text-align:left;border:1px solid #2b2d39;background:#14161f}.flow-node{grid-column:1;grid-row:1/4;width:42px;height:42px;box-shadow:0 0 0 3px #14161f}.flow-step-label,.flow-card strong,.flow-card small{grid-column:2}.flow-step-label{align-self:end}.flow-card strong{max-width:none;align-self:center;font-size:11px}.flow-card small{max-width:none;align-self:start;font-size:9px}.flow-detail{min-height:95px;padding:13px;grid-template-columns:32px minmax(0,1fr) 25px;gap:9px}.flow-detail-number{width:30px;height:30px}.flow-detail p{font-size:9px}.marketing-cta{min-height:0;margin:0 15px 45px;padding:22px 18px;gap:14px}.marketing-cta h2{font-size:21px}.marketing-footer{padding:25px 19px 14px;gap:21px}.footer-links{gap:45px}.footer-bottom{margin-top:0}}
+@media(prefers-reduced-motion:reduce){[data-reveal]{opacity:1;transform:none;transition:none}.hero-copy>.marketing-kicker,.hero-heading-main,.hero-heading-support,.hero-description,.hero-job-search,.hero-copy>.hero-actions,.hero-copy>.hero-points,.hero-visual,.flow-card,.flow-detail{animation:none}.flow-progress{transition:none}.flow-card,.feature-card,.journey-card,.marketing-button,.hero-job-search button{transition:none}}
+.auth-message.success{border-color:#386b58;background:#182d27;color:#a6e6c9}.auth-submit:disabled{opacity:.68;cursor:wait;transform:none}.auth-loading{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;background:#0b0d14;color:#e9e8f1;font-size:13px}.auth-loading-mark{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(140deg,#aa98ff,#735bd2);font:800 19px Manrope,sans-serif;color:white}.auth-loading i{width:150px;height:3px;overflow:hidden;border-radius:4px;background:#252432;position:relative}.auth-loading i:after{content:"";position:absolute;inset:0 auto 0 -45%;width:45%;background:#a995ff;animation:auth-loading 1.2s ease-in-out infinite}@keyframes auth-loading{to{transform:translateX(330%)}}
 
 /* Public landing and frontend-only account screens */
 html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -26,3 +93,297 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 @media(max-width:650px){.marketing-nav{height:65px;padding:0 17px}.marketing-nav nav{display:none}.marketing-nav-actions{gap:14px}.marketing-login{font-size:11px}.marketing-button.small{min-height:35px;padding:0 11px;font-size:10px}.marketing-nav .brand{font-size:18px}.marketing-nav .brand-mark{width:26px;height:26px}.marketing-hero{min-height:0;padding:62px 23px 57px;grid-template-columns:1fr;gap:29px}.hero-copy h1{font-size:clamp(39px,10vw,53px);letter-spacing:-2px}.hero-copy>p{font-size:13px}.hero-points{gap:11px;font-size:9px}.hero-visual{height:350px}.visual-window{width:min(92%,390px);padding:14px}.hero-orbit{width:330px;height:330px}.orbit-two{width:255px;height:255px}.hero-float-card{right:0;bottom:5px}.marketing-features{padding:65px 18px 68px}.marketing-section-heading{margin-bottom:29px}.marketing-section-heading h2,.how-copy h2{font-size:27px}.marketing-section-heading>p{font-size:11px}.feature-grid{gap:10px}.feature-card{min-height:190px;padding:16px 14px}.feature-icon{width:37px;height:37px;margin-bottom:14px}.feature-card h3{font-size:12px}.feature-card p{font-size:10px}.feature-card>a{top:14px;right:12px}.marketing-how{padding:69px 22px 75px;grid-template-columns:1fr;gap:31px}.steps-list li{padding:16px 2px}.marketing-cta{margin:0 16px 62px;padding:25px 21px;align-items:flex-start;flex-direction:column}.marketing-cta h2{font-size:23px}.marketing-cta p{font-size:11px}.marketing-footer{padding:29px 21px 17px;grid-template-columns:1fr;gap:26px}.footer-links{gap:55px}.footer-bottom{font-size:8px}.auth-page{grid-template-columns:1fr}.auth-aside{min-height:0;padding:21px 22px 18px;border-right:0;border-bottom:1px solid #292a36;background:radial-gradient(ellipse at 15% 85%,#7055bb24,transparent 55%),#141520}.auth-aside>.auth-brand{display:none}.auth-aside>div:nth-child(2){margin:24px 0 17px}.auth-aside h1{font-size:26px;max-width:500px;margin:10px 0 7px}.auth-aside p{font-size:11px;margin:0}.auth-aside .marketing-kicker{font-size:9px}.auth-back-link{font-size:10px}.auth-main{min-height:auto;padding:32px 22px 38px}.auth-card{max-width:430px}.auth-card>.auth-brand{display:inline-flex;margin-bottom:26px}.auth-eyebrow{margin-top:0}.auth-card h2{font-size:26px}.signup-page .auth-main{padding-top:27px}.signup-page .auth-card>.auth-brand{margin-bottom:22px}}
 @media(max-width:650px){.marketing-nav{position:relative;z-index:10}.marketing-nav nav.mobile-open{position:absolute;display:grid;gap:0;top:64px;left:0;right:0;padding:9px 17px 14px;background:#11131c;border-bottom:1px solid #32303e;box-shadow:0 16px 28px #0007}.marketing-nav nav.mobile-open a{padding:12px 4px;border-bottom:1px solid #ffffff0c}.marketing-nav nav.mobile-open a:last-child{border-bottom:0}.nav-menu-toggle{display:grid}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marketing-button,.feature-card,.auth-submit{transition:none}}
+
+/* Landing page motion: staged hero, job updates, and a guided application path. */
+.marketing-nav nav a{position:relative;padding:8px 0}
+.marketing-nav nav a:after{content:"";position:absolute;left:0;right:100%;bottom:1px;height:2px;border-radius:2px;background:#a894ff;transition:right .2s ease}
+.marketing-nav nav a:hover:after,.marketing-nav nav a:focus-visible:after{right:0}
+.hero-heading-main,.hero-heading-support{animation:none}
+.hero-title-line,.hero-support-line{display:block;opacity:0;animation:hero-line-in .56s cubic-bezier(.2,.75,.25,1) forwards}
+.hero-title-line:nth-child(1){animation-delay:.1s}.hero-title-line:nth-child(2){animation-delay:.24s}
+.hero-support-line:nth-child(1){animation-delay:.39s}.hero-support-line:nth-child(2){animation-delay:.52s}
+.hero-description{animation-delay:.63s}.hero-job-search{animation-delay:.72s}.hero-copy>.hero-actions{animation-delay:.82s}.hero-copy>.hero-points{animation-delay:.9s}
+.hero-visual{animation:hero-scene-in .8s .95s cubic-bezier(.2,.75,.25,1) both}
+@keyframes hero-line-in{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@keyframes hero-scene-in{from{opacity:0;transform:translateY(20px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+.visual-window{animation:dashboard-float 6s ease-in-out infinite;transform-origin:center}
+@keyframes dashboard-float{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(-1deg) translateY(-8px)}}
+.visual-job-card{padding:12px 10px 10px;border:1px solid #2b2d3b;border-radius:11px;background:linear-gradient(145deg,#191c29,#13151f);box-shadow:0 9px 24px #0003;transition:transform .22s,border-color .22s,box-shadow .22s}
+.visual-job-card:hover{transform:translateY(-3px);border-color:#66588e;box-shadow:0 13px 28px #0005}
+.visual-job-heading{display:flex;align-items:center;gap:9px}.visual-match{display:inline-flex;align-items:center;gap:5px}.visual-match i{width:5px;height:5px;border-radius:50%;background:#80dfbd;box-shadow:0 0 8px #80dfbd;animation:match-pulse 1.8s ease-in-out infinite}
+@keyframes match-pulse{50%{box-shadow:0 0 0 5px #80dfbd18}}
+.visual-job-card h3{margin:11px 0 7px;font:700 14px Manrope,sans-serif;color:#f1eff9}.visual-job-meta{display:flex;gap:13px;color:#a0a2b0;font-size:9px}.visual-job-meta span{display:flex;align-items:center;gap:4px}.visual-job-meta svg{color:#a998f3}
+.visual-apply{width:max-content;display:flex;align-items:center;gap:6px;margin-top:10px;color:#c9bcff!important;font-size:9px;font-weight:700}.visual-apply svg,.marketing-text-link svg,.flow-learn-more svg{transition:transform .2s}.visual-apply:hover svg,.marketing-text-link:hover svg,.flow-card:hover .flow-learn-more svg{transform:translateX(4px)}
+.visual-status{display:block;padding:13px 2px 2px}.visual-status-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;color:#a5a8b5;font-size:9px}.visual-status-heading b{color:#c7baff;font-size:9px;animation:status-label-in .35s ease both}.visual-status-track{height:4px;position:relative;border-radius:5px;background:#292633}.visual-status-fill{position:absolute;inset:0 auto 0 0;width:100%;border-radius:5px;background:linear-gradient(90deg,#7865d2,#b5a3ff);transform:scaleX(var(--status-progress));transform-origin:left center;transition:transform 1.1s cubic-bezier(.2,.75,.25,1)}.visual-status-dot{position:absolute;left:var(--status-position);top:50%;width:9px;height:9px;border:2px solid #181721;border-radius:50%;background:#c8b8ff;transform:translate(-50%,-50%);transition:left 1.1s cubic-bezier(.2,.75,.25,1);box-shadow:0 0 8px #a894ff90}.visual-status-stages{display:flex;justify-content:space-between;margin-top:8px;color:#717585;font-size:7px}.visual-status-stages .complete{color:#c5b7ff}
+@keyframes status-label-in{from{opacity:.35;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+.hero-notice{position:absolute;z-index:3;display:flex;align-items:center;gap:9px;padding:10px 12px;border:1px solid #383448;border-radius:11px;background:#191a25;box-shadow:0 14px 36px #0006;opacity:0;animation:notice-enter .55s cubic-bezier(.2,.75,.25,1) forwards,notice-float 4.2s ease-in-out infinite}
+.hero-notice>span{width:31px;height:31px;flex:none;display:grid;place-items:center;border-radius:9px;background:#28213d;color:#b9a8ff}.hero-notice div{display:grid;gap:4px}.hero-notice b{font-size:9px;text-transform:capitalize}.hero-notice small{font-size:8px;color:#a1a3b0;white-space:nowrap}
+.notice-match{top:27px;left:-7px;animation-delay:1.15s,1.7s}.notice-profile{right:-6px;top:84px;animation-delay:1.35s,1.95s}.notice-application{left:-12px;bottom:47px;animation-delay:1.55s,2.2s}.notice-interview{right:-8px;bottom:8px;animation-delay:1.75s,2.45s}
+@keyframes notice-enter{from{opacity:0;translate:0 15px;scale:.94}to{opacity:1;translate:0 0;scale:1}}
+@keyframes notice-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.flow-cards{--flow-progress:0;--dot-left:12.5%;--dot-top:29px;--dot-start-left:12.5%;--dot-start-top:29px}
+.flow-progress{transition:transform 1.4s cubic-bezier(.2,.75,.25,1)}
+.flow-card{transition:transform .24s,border-color .24s,background .24s,box-shadow .24s;animation:flow-card-in .55s cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--step-index,0) * 100ms)}
+.flow-card:hover{transform:translateY(-4px) scale(1.015);border-color:#66588e;background:#191a27;box-shadow:0 12px 26px #0004}.flow-card.selected{border-color:#65588e;background:#191a27;box-shadow:0 0 0 1px #8e7bda22}
+.flow-card.active .flow-node{animation:node-activate .55s cubic-bezier(.2,.75,.25,1) both}
+@keyframes node-activate{from{transform:scale(.82) rotate(-12deg)}to{transform:scale(1) rotate(0)}}
+.flow-active-tag{position:absolute;right:9px;top:8px;padding:3px 6px;border-radius:9px;background:#2a2440;color:#c4b5ff;font-size:7px;font-weight:700;letter-spacing:.05em;animation:status-label-in .3s ease both}
+.flow-learn-more{display:inline-flex;align-items:center;gap:4px;margin-top:5px;color:#b8a8f8;font-size:9px;font-weight:700}
+.flow-traveler{position:absolute;z-index:3;top:34px;left:var(--dot-start-left);width:10px;height:10px;border-radius:50%;background:#c7b8ff;box-shadow:0 0 0 4px #a894ff24,0 0 14px #a894ff;animation:flow-dot-travel 1.4s cubic-bezier(.2,.75,.25,1) forwards;pointer-events:none}
+@keyframes flow-dot-travel{to{left:var(--dot-left)}}
+.flow-detail{animation:step-detail-in .35s ease both}
+.marketing-button:active,.hero-job-search button:active{transform:scale(.98)}
+.journey-icon,.feature-icon{transition:transform .25s,box-shadow .25s}.journey-card:hover .journey-icon,.feature-card:hover .feature-icon{transform:translateY(-3px) rotate(-5deg);box-shadow:0 7px 18px #8b72ee2a}
+[data-reveal]{transform:translateY(14px) scale(.975);transition:opacity .5s ease,transform .55s cubic-bezier(.2,.75,.25,1);transition-delay:calc(var(--reveal-order,0) * 65ms)}
+[data-reveal].is-visible,[data-reveal]:focus-within{transform:translateY(0) scale(1)}
+@media(max-width:900px){.hero-notice{padding:8px 10px}.notice-match,.notice-application{left:0}.notice-profile,.notice-interview{right:0}}
+@media(max-width:650px){.hero-visual{height:350px;overflow:visible}.visual-window{width:min(88%,360px);padding:12px}.visual-window-top{font-size:10px;padding-bottom:12px}.visual-job-card h3{font-size:12px}.hero-notice{gap:7px;padding:7px 9px}.hero-notice>span{width:27px;height:27px}.hero-notice b{font-size:8px}.hero-notice small{font-size:7px}.notice-match{top:8px;left:-2px}.notice-profile{top:63px;right:-1px}.notice-application{bottom:36px;left:-2px}.notice-interview{bottom:0;right:-1px}.flow-cards{grid-auto-rows:74px}.flow-progress{transition:transform 1.4s cubic-bezier(.2,.75,.25,1)}.flow-traveler{top:var(--dot-start-top);left:31px;animation-name:flow-dot-travel-mobile}.flow-card{position:relative}.flow-active-tag{right:8px;top:7px}.flow-learn-more{display:none}}
+@keyframes flow-dot-travel-mobile{to{top:var(--dot-top)}}
+@media(prefers-reduced-motion:reduce){.hero-title-line,.hero-support-line,.hero-visual,.visual-window,.hero-notice,.visual-match i,.flow-card,.flow-card.active .flow-node,.flow-traveler,.flow-detail{animation:none!important;opacity:1;translate:none;scale:1}.hero-title-line,.hero-support-line{transform:none}.flow-progress,.visual-status-fill,.visual-status-dot{transition:none}.flow-card,.visual-job-card,.journey-icon,.feature-icon,.marketing-nav nav a:after{transition:none}.marketing-nav nav a:after{display:none}[data-reveal]{opacity:1;transform:none}}
+/* Slightly larger landing-page type throughout, without changing app screens. */
+.marketing-site{font-size:15px}
+.marketing-nav nav a,.marketing-login{font-size:14px}
+.marketing-button{font-size:15px}.marketing-button.small{font-size:13px}
+.marketing-kicker{font-size:12px}
+.hero-copy h1{font-size:clamp(42px,5.2vw,66px)}
+.hero-heading-support{font-size:clamp(19px,2.2vw,24px)}
+.hero-copy>p,.marketing-section-heading>p,.how-copy>p,.marketing-cta p{font-size:16px}
+.hero-job-search input,.hero-job-search button{font-size:14px}
+.hero-points{font-size:12px}
+.visual-window-top{font-size:13px}.visual-job-card h3{font-size:15px}.visual-job-meta{font-size:10px}.visual-apply{font-size:10px}.visual-status-heading,.visual-status-heading b{font-size:10px}.visual-status-stages{font-size:8px}.hero-notice b{font-size:10px}.hero-notice small{font-size:9px}
+.marketing-section-heading h2,.how-copy h2,.marketing-cta h2{font-size:clamp(29px,3.2vw,41px)}
+.feature-card h3{font-size:16px}.feature-card p{font-size:12px}.journey-card h3{font-size:14px}.journey-card p{font-size:11px}.journey-number{font-size:11px}
+.flow-card strong{font-size:12px}.flow-card small{font-size:10px}.flow-step-label{font-size:9px}.flow-learn-more{font-size:10px}.flow-detail h3{font-size:13px}.flow-detail p{font-size:11px}
+.footer-brand p{font-size:12px}.footer-links b{font-size:12px}.footer-links a{font-size:11px}.footer-bottom{font-size:10px}
+@media(max-width:650px){
+ .hero-copy h1.hero-heading{font-size:clamp(37px,10vw,49px)}
+ .hero-heading-support{font-size:18px}.hero-copy .hero-description{font-size:12px}
+ .marketing-nav nav.mobile-open a,.marketing-login{font-size:12px}.marketing-button.small{font-size:11px}
+ .hero-points{font-size:10px}.visual-window-top{font-size:11px}.visual-job-card h3{font-size:13px}.visual-job-meta{font-size:10px}.visual-apply{font-size:10px}.hero-notice b{font-size:9px}.hero-notice small{font-size:8px}
+ .marketing-section-heading h2,.how-copy h2{font-size:27px}.marketing-section-heading>p{font-size:11px}
+ .journey-card h3{font-size:13px}.journey-card p{font-size:10px}.feature-card h3{font-size:13px}.feature-card p{font-size:11px}
+ .flow-card strong{font-size:12px}.flow-card small{font-size:10px}.flow-detail p{font-size:10px}
+ .marketing-cta h2{font-size:23px}.marketing-cta p{font-size:12px}.footer-brand p{font-size:11px}.footer-links a{font-size:11px}.footer-bottom{font-size:9px}
+}
+/* Landing hero sizing refinements requested from the page preview. */
+.hero-copy h1{font-size:clamp(48px,5.7vw,74px)}
+.hero-heading-support{font-size:clamp(21px,2.35vw,27px)}
+.marketing-section-heading h2,.how-copy h2,.marketing-cta h2{font-size:clamp(32px,3.35vw,44px)}
+.visual-window{width:min(100%,480px);padding:20px}
+.hero-visual{min-height:465px}
+.visual-job-card{padding:15px 13px 13px}.visual-job-card h3{font-size:17px}.visual-job-meta{font-size:11px}.visual-status-heading,.visual-status-heading b{font-size:11px}.visual-status-stages{font-size:9px}
+@media(max-width:900px){.hero-visual{min-height:410px}.visual-window{width:min(100%,440px)}}
+@media(max-width:650px){.hero-copy h1.hero-heading{font-size:clamp(40px,10.8vw,54px)}.hero-heading-support{font-size:19px}.marketing-section-heading h2,.how-copy h2,.marketing-cta h2{font-size:clamp(28px,7.4vw,34px)}.hero-visual{min-height:350px}.visual-window{width:min(94%,400px);padding:12px}.visual-job-card{padding:12px 10px 10px}.visual-job-card h3{font-size:14px}}
+/* Larger hero search and account action boxes. */
+.hero-job-search{min-height:78px;padding:8px 9px 8px 19px;gap:13px;border-radius:16px}
+.hero-job-search>svg{width:23px;height:23px;flex:none}
+.hero-job-search input{font-size:16px;min-height:56px}
+.hero-job-search button{min-height:60px;padding:0 25px;font-size:16px;border-radius:12px}
+.hero-actions{gap:14px}
+.hero-actions .marketing-button{min-height:60px;padding:0 26px;font-size:16px;border-radius:12px}
+@media(max-width:650px){
+ .hero-job-search{min-height:66px;padding:6px 7px 6px 14px;gap:9px}
+ .hero-job-search>svg{width:20px;height:20px}
+ .hero-job-search input{min-height:50px;font-size:14px}
+ .hero-job-search button{min-height:52px;padding:0 15px;font-size:13px}
+ .hero-actions .marketing-button{min-height:54px;padding:0 19px;font-size:14px}
+}
+/* Tighten the space below the header and give the HireFlow wordmark more presence. */
+.marketing-hero{min-height:520px;padding-top:38px;padding-bottom:48px}
+.marketing-logo .brand{font-size:29px;letter-spacing:-1.3px;gap:12px}
+.marketing-logo .brand-mark{width:38px;height:38px;border-radius:11px}
+@media(max-width:900px){.marketing-hero{padding-top:32px;padding-bottom:38px}}
+@media(max-width:650px){.marketing-hero{padding-top:26px;padding-bottom:38px}.marketing-logo .brand{font-size:23px;gap:9px}.marketing-logo .brand-mark{width:31px;height:31px;border-radius:9px}}
+/* Render the six job-search steps as a connected, numbered flow diagram. */
+.journey-grid{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:20px;row-gap:34px;isolation:isolate}
+.journey-card{min-height:182px;overflow:visible;border-color:#39344e;background:linear-gradient(145deg,#1a1c28,#13151e);box-shadow:0 12px 30px #0003;transition:transform .25s,border-color .25s,box-shadow .25s}
+.journey-card:hover{transform:translateY(-5px);border-color:#8f7be2;box-shadow:0 18px 36px #0005}
+.journey-card:nth-child(4){grid-column:3;grid-row:2}.journey-card:nth-child(5){grid-column:2;grid-row:2}.journey-card:nth-child(6){grid-column:1;grid-row:2}
+.journey-card:after{content:"";position:absolute;z-index:4;pointer-events:none;background:#9a86f2;filter:drop-shadow(0 0 5px #9a86f255)}
+.journey-card:nth-child(1):after,.journey-card:nth-child(2):after{width:32px;height:8px;right:-27px;top:50%;clip-path:polygon(0 38%,72% 38%,72% 0,100% 50%,72% 100%,72% 62%,0 62%);transform:translateY(-50%)}
+.journey-card:nth-child(3):after{width:8px;height:38px;right:34px;bottom:-35px;clip-path:polygon(38% 0,62% 0,62% 72%,100% 72%,50% 100%,0 72%,38% 72%)}
+.journey-card:nth-child(4):after,.journey-card:nth-child(5):after{width:32px;height:8px;left:-27px;top:50%;clip-path:polygon(28% 0,28% 38%,100% 38%,100% 62%,28% 62%,28% 100%,0 50%);transform:translateY(-50%)}
+.journey-card .journey-icon{width:54px;height:54px}.journey-card .journey-number{left:62px;top:59px;width:29px;height:29px;font-size:12px}
+@media(max-width:900px){
+ .journey-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}
+ .journey-card:nth-child(1){grid-column:1;grid-row:1}.journey-card:nth-child(2){grid-column:2;grid-row:1}.journey-card:nth-child(3){grid-column:2;grid-row:2}.journey-card:nth-child(4){grid-column:1;grid-row:2}.journey-card:nth-child(5){grid-column:1;grid-row:3}.journey-card:nth-child(6){grid-column:2;grid-row:3}
+ .journey-card:nth-child(2):after,.journey-card:nth-child(4):after{width:8px;height:35px;left:auto;right:32px;top:auto;bottom:-32px;transform:none;clip-path:polygon(38% 0,62% 0,62% 72%,100% 72%,50% 100%,0 72%,38% 72%)}
+ .journey-card:nth-child(3):after,.journey-card:nth-child(5):after{width:32px;height:8px;left:-27px;right:auto;top:50%;bottom:auto;transform:translateY(-50%);clip-path:polygon(28% 0,28% 38%,100% 38%,100% 62%,28% 62%,28% 100%,0 50%)}
+ .journey-card:nth-child(1):after{width:32px;height:8px;right:-27px;left:auto;top:50%;bottom:auto;transform:translateY(-50%);clip-path:polygon(0 38%,72% 38%,72% 0,100% 50%,72% 100%,72% 62%,0 62%)}
+ .journey-card:nth-child(6):after{display:none}
+}
+@media(max-width:650px){
+ .journey-grid{grid-template-columns:minmax(0,1fr);gap:22px;max-width:480px}
+ .journey-card:nth-child(n){grid-column:1;grid-row:auto;min-height:126px;padding:16px 17px 16px 82px}
+ .journey-card:nth-child(n) .journey-icon{position:absolute;left:16px;top:20px;width:48px;height:48px}
+ .journey-card:nth-child(n) .journey-number{left:49px;top:54px;width:25px;height:25px;font-size:10px}
+ .journey-card:nth-child(n) h3{margin:7px 0;font-size:14px}
+ .journey-card:nth-child(n) p{font-size:11px}
+ .journey-card:nth-child(n):after{display:block;width:8px;height:25px;left:36px;right:auto;top:auto;bottom:-23px;transform:none;clip-path:polygon(38% 0,62% 0,62% 72%,100% 72%,50% 100%,0 72%,38% 72%)}
+ .journey-card:last-child:after{display:none}
+}
+/* Replace the stacked journey tiles with one continuous left-to-right process rail. */
+.journey-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:start;overflow:visible;padding:10px 0 16px}
+.journey-card,.journey-card:nth-child(n){grid-column:auto;grid-row:auto;min-width:0;min-height:0;padding:0 8px 10px;border:0;border-radius:0;background:transparent;box-shadow:none;text-align:center;overflow:visible}
+.journey-card:hover{transform:translateY(-3px);border:0;background:transparent;box-shadow:none}
+.journey-card:after{content:"";position:absolute;z-index:3;top:27px;left:calc(50% + 28px);right:auto;bottom:auto;width:calc(100% - 42px);height:8px;transform:none;clip-path:polygon(0 38%,calc(100% - 8px) 38%,calc(100% - 8px) 0,100% 50%,calc(100% - 8px) 100%,calc(100% - 8px) 62%,0 62%);background:linear-gradient(#a894ff,#a894ff) center/100% 2px no-repeat;filter:drop-shadow(0 0 4px #a894ff55)}
+.journey-card:last-child:after{display:none}
+.journey-card .journey-icon{position:relative;z-index:2;width:56px;height:56px;margin:0 auto 18px;background-color:#1e1a30;box-shadow:0 0 0 8px #0c0e15,0 0 0 9px #6e5aa655}
+.journey-card .journey-number{z-index:3;left:calc(50% + 15px);top:40px;width:27px;min-width:27px;height:27px;border:2px solid #0c0e15;font-size:11px}
+.journey-card h3{margin:0 0 9px;font-size:13px;line-height:1.4}.journey-card p{max-width:165px;margin:0 auto;font-size:10px;line-height:1.65}
+@media(max-width:900px){.journey-grid{grid-template-columns:repeat(6,minmax(155px,1fr));overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;padding:12px 4px 20px;scrollbar-color:#66578e #171822;scrollbar-width:thin}.journey-card,.journey-card:nth-child(n){grid-column:auto;grid-row:auto;scroll-snap-align:center}.journey-card:after{display:block}.journey-card:last-child:after{display:none}}
+@media(max-width:650px){.journey-grid{grid-template-columns:repeat(6,minmax(150px,1fr));gap:10px;margin-right:-18px;padding:12px 18px 20px 4px}.journey-card,.journey-card:nth-child(n){min-height:0;padding:0 7px 8px}.journey-card .journey-icon{width:52px;height:52px;margin-bottom:17px}.journey-card .journey-number{left:calc(50% + 13px);top:37px;width:25px;min-width:25px;height:25px}.journey-card h3{font-size:13px;margin:0 0 7px}.journey-card p{font-size:10px}}
+/* Large serpentine diagram for the six job-search stages. */
+.journey-grid{position:relative;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(190px,auto);gap:55px 28px;max-width:1124px;padding:10px 0 18px;overflow:visible;isolation:isolate}
+.journey-route{position:absolute;inset:0;width:100%;height:100%;z-index:0;overflow:visible;color:#a995ff;pointer-events:none}
+.journey-route path{fill:none;stroke:#927ce7;stroke-width:3;stroke-dasharray:8 9;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px #927ce755);animation:journey-route-flow 18s linear infinite}
+@keyframes journey-route-flow{to{stroke-dashoffset:-170}}
+.journey-card,.journey-card:nth-child(n){position:relative;z-index:1;grid-column:auto;grid-row:auto;min-width:0;min-height:190px;padding:0 16px 12px;border:0;border-radius:0;background:transparent;box-shadow:none;text-align:center;overflow:visible;transition:transform .25s}
+.journey-card:nth-child(5){grid-column:3;grid-row:2}.journey-card:nth-child(6){grid-column:2;grid-row:2}.journey-card:nth-child(7){grid-column:1;grid-row:2}
+.journey-card:after{display:none!important}
+.journey-card:hover{transform:translateY(-5px);background:transparent;box-shadow:none}
+.journey-card .journey-icon{position:relative;z-index:2;width:78px;height:78px;margin:0 auto 18px;border-width:2px;background-color:#201b34;box-shadow:0 0 0 9px #0c0e15,0 0 0 11px #8e79e944,0 12px 28px #0005;transition:transform .25s,box-shadow .25s}
+.journey-card:hover .journey-icon{transform:scale(1.08);box-shadow:0 0 0 9px #0c0e15,0 0 0 13px #9d88f477,0 14px 30px #0007}
+.journey-card .journey-number{left:calc(50% + 20px);top:54px;width:34px;min-width:34px;height:34px;border-width:3px;font-size:13px;box-shadow:0 3px 12px #0007}
+.journey-card h3{max-width:270px;margin:0 auto 9px;font-size:17px;line-height:1.35}.journey-card p{max-width:270px;margin:0 auto;font-size:13px;line-height:1.65}
+@media(max-width:900px){
+ .journey-grid{display:flex;gap:0;max-width:none;margin:0 -20px;padding:18px 24px 25px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#7969b7 #171822}
+ .journey-route{display:none}
+ .journey-card,.journey-card:nth-child(n){flex:0 0 275px;min-height:250px;padding:6px 26px 20px;scroll-snap-align:center}
+ .journey-card .journey-icon{width:76px;height:76px;margin-bottom:19px}
+ .journey-card .journey-number{left:calc(50% + 17px);top:57px}
+ .journey-card:after{display:block!important;top:43px;left:calc(50% + 50px);right:auto;bottom:auto;width:calc(100% - 100px);height:3px;clip-path:none;transform:none;background:repeating-linear-gradient(90deg,#947fe8 0 8px,transparent 8px 15px);filter:none}
+ .journey-card:last-child:after{display:none!important}
+}
+@media(max-width:650px){
+ .journey-grid{margin:0 -18px;padding:16px 19px 22px}
+ .journey-card,.journey-card:nth-child(n){flex-basis:265px;min-height:230px;padding:4px 22px 16px}
+ .journey-card .journey-icon{width:72px;height:72px}.journey-card .journey-number{left:calc(50% + 16px);top:53px;width:31px;min-width:31px;height:31px}
+ .journey-card h3{font-size:16px;margin:0 auto 9px}.journey-card p{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.journey-route path{animation:none}}
+/* Keep each step's title and explanation prominent inside the connected diagram. */
+.journey-card,.journey-card:nth-child(n){min-height:205px;padding:18px 15px 16px;border:1px solid #333044;border-radius:18px;background:linear-gradient(145deg,#191b27f2,#12141df5);box-shadow:0 12px 28px #0003;text-align:center}
+.journey-card:hover{border-color:#8e79e9;background:linear-gradient(145deg,#201d31,#151722);box-shadow:0 18px 34px #0005}
+.journey-card h3{display:block;position:relative;z-index:2;color:#f4f1ff!important;font-size:17px;line-height:1.4;margin:0 auto 10px;text-shadow:0 1px 8px #0008}
+.journey-card p{display:block;position:relative;z-index:2;max-width:290px;color:#c2c3d0!important;font-size:13px;line-height:1.7;margin:0 auto;text-shadow:0 1px 8px #0008}
+.journey-card .journey-icon{margin-bottom:16px}
+@media(max-width:900px){.journey-card,.journey-card:nth-child(n){min-height:245px;padding:18px 22px 20px}.journey-card:after{top:55px}.journey-card h3{font-size:17px}.journey-card p{font-size:13px}}
+@media(max-width:650px){.journey-card,.journey-card:nth-child(n){min-height:225px;padding:16px 20px 18px}.journey-card h3{font-size:16px}.journey-card p{font-size:12px}}
+/* Reference-inspired winding path with alternating milestones and adjacent copy. */
+.journey-grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:150px;gap:0;max-width:900px;min-height:900px;margin:auto;padding:0 10px;overflow:visible;isolation:isolate}
+.journey-route{position:absolute;inset:0;width:100%;height:100%;z-index:0;overflow:visible;color:#8eb5f5;pointer-events:none}
+.journey-route path{fill:none;stroke:#91b7f5;stroke-width:8;stroke-dasharray:18 19;stroke-linecap:butt;stroke-linejoin:round;filter:drop-shadow(0 2px 3px #91b7f544);animation:journey-route-flow 22s linear infinite}
+@keyframes journey-route-flow{to{stroke-dashoffset:-185}}
+.journey-card,.journey-card:nth-child(n){position:relative;z-index:1;display:block;grid-column:1;grid-row:auto;min-width:0;min-height:150px;height:150px;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;text-align:left;overflow:visible;transition:none}
+.journey-card:hover{transform:none;background:transparent;box-shadow:none}
+.journey-card:after{display:none!important}
+.journey-card .journey-icon{position:absolute;z-index:2;top:50%;left:26%;width:112px;height:112px;margin:0;transform:translate(-50%,-50%);border:2px solid #e4e9f1;border-radius:50%;background:#f9fbff;box-shadow:0 0 0 8px #0c0e15,0 3px 22px #0003;transition:transform .2s,box-shadow .2s}
+.journey-card:hover .journey-icon{transform:translate(-50%,-50%) scale(1.045);box-shadow:0 0 0 8px #0c0e15,0 5px 28px #0005}
+.journey-card:nth-of-type(even) .journey-icon{left:74%}
+.journey-card .journey-icon svg{width:38px;height:38px}
+.journey-card .journey-number{position:absolute;z-index:3;left:calc(26% + 42px);top:calc(50% + 31px);width:40px;min-width:40px;height:40px;border:3px solid #0c0e15;border-radius:50%;background:#11b79b;color:#fff;font:700 14px Manrope,sans-serif;box-shadow:0 3px 12px #0005}
+.journey-card:nth-of-type(even) .journey-number{left:calc(74% - 82px);background:#168fcb}
+.journey-card h3,.journey-card p{position:absolute;z-index:2;left:53%;width:42%;max-width:360px;margin:0;color:#f5f3fc!important;text-align:left;text-shadow:0 2px 8px #0008}
+.journey-card h3{top:calc(50% - 25px);font:700 21px/1.3 Manrope,sans-serif}
+.journey-card p{top:calc(50% + 8px);color:#c9cbd6!important;font-size:15px;line-height:1.55}
+.journey-card:nth-of-type(even) h3,.journey-card:nth-of-type(even) p{left:5%;width:39%;text-align:right}
+@media(max-width:900px){
+ .journey-grid{max-width:720px;grid-auto-rows:145px;min-height:870px;padding:0 8px}
+ .journey-card,.journey-card:nth-child(n){min-height:145px;height:145px;padding:0}
+ .journey-card .journey-icon{width:100px;height:100px}
+ .journey-card h3{font-size:19px}.journey-card p{font-size:14px}
+}
+@media(max-width:650px){
+ .journey-grid{grid-auto-rows:150px;min-height:900px;padding:0 5px}
+ .journey-card,.journey-card:nth-child(n){height:150px;min-height:150px}
+ .journey-card .journey-icon{left:27%;width:88px;height:88px;box-shadow:0 0 0 6px #0c0e15,0 3px 18px #0003}
+ .journey-card:nth-of-type(even) .journey-icon{left:73%}
+ .journey-card .journey-icon svg{width:31px;height:31px}
+ .journey-card .journey-number{left:calc(27% + 31px);top:calc(50% + 24px);width:33px;min-width:33px;height:33px;font-size:12px}
+ .journey-card:nth-of-type(even) .journey-number{left:calc(73% - 64px)}
+ .journey-card h3,.journey-card p{left:51%;width:46%;max-width:none}
+ .journey-card h3{top:calc(50% - 24px);font-size:15px;line-height:1.25}
+ .journey-card p{top:calc(50% + 8px);font-size:11px;line-height:1.45}
+ .journey-card:nth-of-type(even) h3,.journey-card:nth-of-type(even) p{left:0;width:42%;text-align:right}
+ .journey-route path{stroke-width:7;stroke-dasharray:14 16}
+}
+@media(prefers-reduced-motion:reduce){.journey-route path{animation:none}}
+/* Stack the How HireFlow Works introduction above its four step blocks. */
+.marketing-how{display:flex;flex-direction:column;align-items:stretch;gap:34px}
+.how-copy{width:100%;max-width:820px;margin:0 auto;text-align:center}
+.how-copy .marketing-kicker{justify-content:center}
+.how-copy h2{max-width:780px;margin:14px auto 12px}
+.how-copy>p{max-width:700px;margin:0 auto}
+.how-copy .marketing-text-link{justify-content:center}
+.flow-experience{width:100%;max-width:1124px;margin:0 auto}
+@media(max-width:650px){.marketing-how{gap:25px}.how-copy{text-align:left}.how-copy .marketing-kicker{justify-content:flex-start}.how-copy h2,.how-copy>p{margin-left:0;margin-right:0}.how-copy .marketing-text-link{justify-content:flex-start}}
+/* Make the HireFlow header wordmark the clearest brand element. */
+.marketing-logo .brand{font-size:36px;letter-spacing:-1.7px;gap:14px}
+.marketing-logo .brand-mark{width:48px;height:48px;border-radius:14px}
+@media(max-width:650px){.marketing-logo .brand{font-size:27px;letter-spacing:-1.2px;gap:10px}.marketing-logo .brand-mark{width:36px;height:36px;border-radius:11px}}
+/* Turn the four feature cards into a clear connected workflow. */
+.feature-grid{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;isolation:isolate;overflow:visible}
+.feature-route{position:absolute;z-index:0;top:0;left:0;width:100%;height:100px;overflow:visible;color:#a894ff;pointer-events:none}
+.feature-route path{fill:none;stroke:#a894ff;stroke-width:4;stroke-dasharray:9 10;stroke-linecap:round;filter:drop-shadow(0 0 5px #a894ff66);animation:feature-route-flow 16s linear infinite}
+@keyframes feature-route-flow{to{stroke-dashoffset:-150}}
+.feature-card,.feature-card[data-reveal]{z-index:1;min-height:290px;padding:8px 20px 22px;display:flex;flex-direction:column;align-items:center;text-align:center;border:0;border-radius:16px;background:linear-gradient(180deg,#151722a6 0%,#11131b99 100%);box-shadow:inset 0 0 0 1px #ffffff09;transition:transform .25s,background .25s,box-shadow .25s}
+.feature-card:hover{transform:translateY(-5px);background:linear-gradient(180deg,#1b1a29,#13151e);box-shadow:inset 0 0 0 1px #a894ff55,0 15px 30px #0004}
+.feature-card .feature-icon{position:relative;z-index:2;width:76px;height:76px;flex:none;margin:4px 0 10px;border-radius:50%;border:2px solid #65558e;background:#211d32;box-shadow:0 0 0 8px #10121a,0 0 0 10px #8f7be744,0 8px 20px #0004}
+.feature-card .feature-icon svg{width:30px;height:30px}
+.feature-step{display:block;margin:6px 0 9px;color:#bcaeff;font-size:11px;font-weight:800;letter-spacing:.15em}
+.feature-card h3{margin:0 0 9px;font:700 18px/1.35 Manrope,sans-serif;color:#f4f2fc}
+.feature-card p{max-width:230px;margin:0;color:#b0b3c0;font-size:13px;line-height:1.65}
+.feature-card>a{position:static;display:none}
+.feature-card:after{display:none}
+@media(max-width:900px){
+ .feature-grid{display:flex;gap:14px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;padding:8px 5px 20px;scrollbar-width:thin;scrollbar-color:#7969b7 #171822}
+ .feature-card,.feature-card[data-reveal]{flex:0 0 270px;min-height:275px;scroll-snap-align:center}
+ .feature-route{display:none}
+ .feature-card:not(:last-child):after{content:"";position:absolute;z-index:3;display:block;top:45px;left:calc(50% + 40px);width:calc(100% - 66px);height:8px;clip-path:polygon(0 40%,calc(100% - 8px) 40%,calc(100% - 8px) 0,100% 50%,calc(100% - 8px) 100%,calc(100% - 8px) 60%,0 60%);background:linear-gradient(#a894ff,#a894ff) center/100% 2px no-repeat}
+}
+@media(max-width:650px){.feature-card,.feature-card[data-reveal]{flex-basis:250px;min-height:260px;padding:8px 18px 20px}.feature-card h3{font-size:17px}.feature-card p{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.feature-route path{animation:none}}
+/* Dashboard motion system: staggered entry, connected navigation, and responsive card feedback. */
+@keyframes dashboard-enter{from{opacity:0;translate:0 18px;scale:.985}to{opacity:1;translate:0 0;scale:1}}
+@keyframes sidebar-enter{from{opacity:0;translate:-12px 0}to{opacity:1;translate:0 0}}
+@keyframes nav-active{from{transform:scaleY(.25);opacity:.35}to{transform:scaleY(1);opacity:1}}
+.sidebar .side-top{animation:sidebar-enter .45s .04s both cubic-bezier(.2,.75,.25,1)}
+.workspace-switch{animation:sidebar-enter .45s .1s both cubic-bezier(.2,.75,.25,1);transition:border-color .22s,background .22s,transform .22s,box-shadow .22s}
+.workspace-switch:hover{transform:translateY(-2px);border-color:#66588e;background:#171923;box-shadow:0 8px 22px #0003}
+.workspace-avatar{transition:transform .3s,box-shadow .3s}.workspace-switch:hover .workspace-avatar{transform:rotate(-7deg) scale(1.07);box-shadow:0 0 0 4px #9b8afb25}
+.sidebar .nav-caption{animation:sidebar-enter .4s .14s both}
+.sidebar nav .nav-link{position:relative;overflow:hidden;animation:sidebar-enter .4s calc(.16s + var(--nav-order,0)*45ms) both;transition:color .22s,background .22s,transform .22s}
+.sidebar nav .nav-link:before{content:"";position:absolute;inset:7px auto 7px 0;width:3px;border-radius:0 4px 4px 0;background:linear-gradient(#c2b4ff,#8d74f1);transform:scaleY(0);opacity:0;transition:transform .24s,opacity .24s}
+.sidebar nav .nav-link.selected:before{transform:scaleY(1);opacity:1;animation:nav-active .28s ease both}
+.sidebar nav .nav-link:hover{transform:translateX(3px)}
+.sidebar nav .nav-link svg{transition:transform .24s,color .24s}.sidebar nav .nav-link:hover svg{transform:scale(1.12) rotate(-4deg)}
+.sidebar .upgrade-card{position:relative;overflow:hidden;animation:dashboard-enter .55s .45s both cubic-bezier(.2,.75,.25,1);transition:transform .25s,border-color .25s,box-shadow .25s}
+.sidebar .upgrade-card:after{content:"";position:absolute;inset:-70% auto -70% -35%;width:24%;background:linear-gradient(90deg,transparent,#ffffff12,transparent);transform:rotate(24deg) translateX(-280%);transition:transform .75s ease;pointer-events:none}
+.sidebar .upgrade-card:hover{transform:translateY(-3px);border-color:#65588e;box-shadow:0 15px 32px #0004}.sidebar .upgrade-card:hover:after{transform:rotate(24deg) translateX(720%)}
+.sidebar .upgrade-icon{transition:transform .3s}.sidebar .upgrade-card:hover .upgrade-icon{transform:translateY(-3px) rotate(-9deg)}
+.sidebar-profile{animation:sidebar-enter .45s .52s both;transition:background .2s,border-color .2s;padding-left:3px;padding-right:3px;border-radius:9px}.sidebar-profile:hover{background:#ffffff06}.sidebar-profile .avatar{transition:transform .25s,box-shadow .25s}.sidebar-profile:hover .avatar{transform:scale(1.07);box-shadow:0 0 0 3px #a894ff35}
+.page-content>.welcome-row{animation:dashboard-enter .5s .02s both cubic-bezier(.2,.75,.25,1)}
+.stats-grid .stat-card{animation:dashboard-enter .55s calc(.08s + var(--card-order,0)*80ms) both cubic-bezier(.2,.75,.25,1);transition:translate .23s,scale .23s,border-color .23s,box-shadow .23s,background .23s}
+.stats-grid .stat-card:nth-child(1){--card-order:0}.stats-grid .stat-card:nth-child(2){--card-order:1}.stats-grid .stat-card:nth-child(3){--card-order:2}.stats-grid .stat-card:nth-child(4){--card-order:3}
+.stats-grid .stat-card:hover{translate:0 -5px;scale:1.015;border-color:#625583;box-shadow:0 16px 34px #0004;background:linear-gradient(145deg,#1b1e2a,#141720)}
+.stat-icon{transition:transform .25s,box-shadow .25s}.stat-card:hover .stat-icon{transform:scale(1.1) rotate(-6deg);box-shadow:0 6px 18px #9b8afb30}
+.analytics-grid>*{animation:dashboard-enter .6s .36s both cubic-bezier(.2,.75,.25,1)}.analytics-grid>*:nth-child(2){animation-delay:.46s}
+.dashboard-lower>.panel{animation:dashboard-enter .6s .5s both cubic-bezier(.2,.75,.25,1)}.dashboard-lower>.panel:nth-child(2){animation-delay:.62s}
+.job-card,.company-card,.candidate-card,.recruiter-card{animation:dashboard-enter .5s calc(.05s + var(--card-order,0)*65ms) both cubic-bezier(.2,.75,.25,1);transition:translate .22s,scale .22s,border-color .22s,box-shadow .22s,background .22s}
+.job-list>.job-card:nth-child(1),.company-grid>.company-card:nth-child(1),.candidate-grid>.candidate-card:nth-child(1),.recruiter-grid>.recruiter-card:nth-child(1){--card-order:0}
+.job-list>.job-card:nth-child(2),.company-grid>.company-card:nth-child(2),.candidate-grid>.candidate-card:nth-child(2),.recruiter-grid>.recruiter-card:nth-child(2){--card-order:1}
+.job-list>.job-card:nth-child(3),.company-grid>.company-card:nth-child(3),.candidate-grid>.candidate-card:nth-child(3),.recruiter-grid>.recruiter-card:nth-child(3){--card-order:2}
+.job-list>.job-card:nth-child(4),.company-grid>.company-card:nth-child(4),.candidate-grid>.candidate-card:nth-child(4),.recruiter-grid>.recruiter-card:nth-child(4){--card-order:3}
+.company-card:hover,.candidate-card:hover,.recruiter-card:hover{translate:0 -5px;scale:1.01;border-color:#66588e;box-shadow:0 16px 32px #0004}
+.job-card:hover{translate:4px 0;border-color:#66588e;background:#171a24;box-shadow:0 10px 25px #0003}
+.application-item{animation:dashboard-enter .42s calc(.1s + var(--card-order,0)*65ms) both}.application-item:nth-child(1){--card-order:0}.application-item:nth-child(2){--card-order:1}.application-item:nth-child(3){--card-order:2}.application-item:nth-child(4){--card-order:3}.application-item:nth-child(5){--card-order:4}
+.pipeline-stats>span,.report-kpis>div{animation:dashboard-enter .45s calc(.08s + var(--card-order,0)*70ms) both}.pipeline-stats>span:nth-child(1),.report-kpis>div:nth-child(1){--card-order:0}.pipeline-stats>span:nth-child(2),.report-kpis>div:nth-child(2){--card-order:1}.pipeline-stats>span:nth-child(3),.report-kpis>div:nth-child(3){--card-order:2}.pipeline-stats>span:nth-child(4),.report-kpis>div:nth-child(4){--card-order:3}
+.panel,.chart-card{transition:border-color .22s,box-shadow .22s}.panel:hover,.chart-card:hover{border-color:#353348;box-shadow:0 13px 30px #0002}
+.primary-btn,.secondary-btn,.icon-btn,.text-button,.card-more{transition:transform .2s,filter .2s,color .2s,background .2s,border-color .2s}.primary-btn:hover,.secondary-btn:hover{transform:translateY(-2px)}.primary-btn:active,.secondary-btn:active{transform:scale(.98)}
+.status-badge{transition:filter .2s,transform .2s}.job-card:hover .status-badge,.application-item:hover .status-badge{filter:brightness(1.15);transform:scale(1.04)}
+@media(prefers-reduced-motion:reduce){
+ .sidebar .side-top,.workspace-switch,.sidebar .nav-caption,.sidebar nav .nav-link,.sidebar .upgrade-card,.sidebar-profile,.page-content>.welcome-row,.stats-grid .stat-card,.analytics-grid>*,.dashboard-lower>.panel,.job-card,.company-card,.candidate-card,.recruiter-card,.application-item,.pipeline-stats>span,.report-kpis>div{animation:none!important;opacity:1;translate:none;scale:1}
+ .sidebar nav .nav-link,.workspace-switch,.workspace-avatar,.sidebar .upgrade-card,.sidebar-profile,.stat-card,.stat-icon,.job-card,.company-card,.candidate-card,.recruiter-card,.primary-btn,.secondary-btn,.icon-btn,.text-button,.card-more,.panel,.chart-card,.status-badge{transition:none!important}
+ .sidebar .upgrade-card:after{display:none}
+}
