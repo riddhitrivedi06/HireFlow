@@ -1,38 +1,18 @@
-<<<<<<< HEAD
 # HireFlow — Job Portal Management System
 
-A polished frontend dashboard for a job portal management system, built for a college DBMS project demonstration. The app uses realistic local mock data and browser-only demo interactions. It does not include a backend, database, or API, and is organized so a Django/MySQL backend can be added later.
+HireFlow is a React job platform frontend with a public landing page, frontend-only login and signup screens, and an existing hiring dashboard for jobs, companies, candidates, recruiters, and applications. Demo interactions run in the browser; authentication is not connected.
 
-## Tech stack
+Routes: `/` landing, `/login`, `/signup`, `/dashboard`, `/jobs`, `/companies`, `/candidates`, `/recruiters`, `/applications`, `/reports`, and `/settings`.
 
-- React and Vite
-- JavaScript and CSS
-- Lucide React icons
-- Recharts analytics
+See [deployment.md](./deployment.md) for setup, environment configuration, seed mode, backend integration, and Vercel deployment steps.
 
-## Run locally
+## Quick start
 
-From this folder in PowerShell:
+Requires Node.js 20.19+ or 22.12+ and npm.
 
 ```powershell
-npm.cmd install
+npm.cmd ci
 npm.cmd run dev
 ```
 
-Vite prints the development URL in the terminal. By default it is **http://localhost:5173/**.
-
-## Project structure
-
-- `src/components/` — navigation, charts, shared UI widgets
-- `src/data/mockData.js` — editable sample jobs, people, applications, and analytics
-- `src/pages/` — dashboard and each portal page
-- `src/App.jsx` — client-side page switching and toast messages
-- `src/styles.css` — responsive dark dashboard design
-
-## Demo interactions
-
-Use the sidebar to switch pages. Search filters visible records; the Jobs page has category and location filters, and Applications has status filters. Notification and profile menus open from the top bar. Job details include a demo apply action. Forms, invite actions, export actions, and settings use frontend-only confirmations.
-=======
-# HireFlow
-Job Portal Management System
->>>>>>> fb89ee0b762009eeea84d6a0fd3cc99da161214c
+Open the URL printed by Vite (usually http://localhost:5173).
