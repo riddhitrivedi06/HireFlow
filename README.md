@@ -59,9 +59,9 @@ The browser stores the demo profile and session locally. The app does not verify
 | `/reports` | Hiring reports |
 | `/settings` | Profile and preferences |
 
-## Sample data
+## Live demo
 
-Dashboard records are defined in [`src/data/mockData.js`](src/data/mockData.js). The landing-page statistics use these sample records and are labeled as demo data.
+https://hireflow-lyart-pi.vercel.app/
 
 ## Build and preview
 
