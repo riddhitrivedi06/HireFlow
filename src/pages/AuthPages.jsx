@@ -42,7 +42,7 @@ export function LoginPage() {
 
 export function SignupPage() {
   const { signUp, loading } = useAuth()
-  const [name, setName] = useState(''), [email, setEmail] = useState(''), [password, setPassword] = useState(''), [confirm, setConfirm] = useState(''), [role, setRole] = useState('job_seeker'), [terms, setTerms] = useState(false), [show, setShow] = useState(false), [showConfirm, setShowConfirm] = useState(false), [message, setMessage] = useState(''), [pending, setPending] = useState(false)
+  const [name, setName] = useState(''), [email, setEmail] = useState(''), [password, setPassword] = useState(''), [confirm, setConfirm] = useState(''), [role, setRole] = useState(() => new URLSearchParams(window.location.search).get('role') === 'recruiter' ? 'recruiter' : 'job_seeker'), [terms, setTerms] = useState(false), [show, setShow] = useState(false), [showConfirm, setShowConfirm] = useState(false), [message, setMessage] = useState(''), [pending, setPending] = useState(false)
   async function submit(event) {
     event.preventDefault(); setMessage('')
     if (name.trim().length < 2) return setMessage('Enter your full name to continue.')
