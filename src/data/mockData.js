@@ -40,9 +40,18 @@ const seedApplications = [
 ]
 const seedMonthly = [{month:'May',apps:240,hires:32},{month:'Jun',apps:310,hires:45},{month:'Jul',apps:280,hires:39},{month:'Aug',apps:390,hires:58},{month:'Sep',apps:340,hires:49},{month:'Oct',apps:460,hires:72},{month:'Nov',apps:410,hires:64},{month:'Dec',apps:520,hires:86}]
 
-export const jobs = seedDataEnabled ? seedJobs : []
-export const candidates = seedDataEnabled ? seedCandidates : []
-export const companies = seedDataEnabled ? seedCompanies : []
-export const recruiters = seedDataEnabled ? seedRecruiters : []
-export const applications = seedDataEnabled ? seedApplications : []
-export const monthly = seedDataEnabled ? seedMonthly : []
+export let jobs = seedDataEnabled ? seedJobs : []
+export let candidates = seedDataEnabled ? seedCandidates : []
+export let companies = seedDataEnabled ? seedCompanies : []
+export let recruiters = seedDataEnabled ? seedRecruiters : []
+export let applications = seedDataEnabled ? seedApplications : []
+export let monthly = seedDataEnabled ? seedMonthly : []
+
+export function replaceCollections(recordsByName) {
+  if (Array.isArray(recordsByName.jobs)) jobs = [...recordsByName.jobs]
+  if (Array.isArray(recordsByName.candidates)) candidates = [...recordsByName.candidates]
+  if (Array.isArray(recordsByName.companies)) companies = [...recordsByName.companies]
+  if (Array.isArray(recordsByName.recruiters)) recruiters = [...recordsByName.recruiters]
+  if (Array.isArray(recordsByName.applications)) applications = [...recordsByName.applications]
+  if (Array.isArray(recordsByName.monthly)) monthly = [...recordsByName.monthly]
+}

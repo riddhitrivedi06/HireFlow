@@ -1,5 +1,6 @@
 import { apiConfig, seedDataEnabled } from '../config/api'
 import * as seed from '../data/mockData'
+import { replaceCollections } from '../data/mockData'
 import { apiRequest } from './apiClient'
 
 export async function getCollection(name) {
@@ -12,10 +13,7 @@ export async function getCollection(name) {
 export async function loadCollections() {
   const names = Object.keys(apiConfig.endpoints)
   const results = await Promise.all(names.map(async name => [name, await getCollection(name)]))
-  for (const [name, records] of results) {
-    const target = seed[name]
-    if (Array.isArray(target) && Array.isArray(records)) target.splice(0, target.length, ...records)
-  }
+  replaceCollections(Object.fromEntries(results.filter(([name, records]) => Array.isArray(seed[name]) && Array.isArray(records))))
 }
 
 export function createRecord(name, record) {
