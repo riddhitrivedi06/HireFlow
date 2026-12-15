@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { ArrowLeft, Eye, EyeOff, Layers2, LockKeyhole, Mail, UserRound } from 'lucide-react'
+import GoogleSignInButton from '../components/GoogleSignInButton'
 import { useAuth } from '../context/AuthContext'
 
 function AuthBrand() {
@@ -17,8 +18,13 @@ function AuthLayout({ children, signup = false }) {
 }
 
 export function LoginPage() {
-  const { signIn, loading } = useAuth()
+  const { signIn, signInWithGoogle, loading } = useAuth()
   const [email, setEmail] = useState(''), [password, setPassword] = useState(''), [remember, setRemember] = useState(false), [show, setShow] = useState(false), [message, setMessage] = useState(''), [pending, setPending] = useState(false)
+  async function continueWithGoogle(credential) {
+    const { error } = await signInWithGoogle({ credential })
+    if (error) throw error
+    window.location.replace('/dashboard')
+  }
   async function submit(event) {
     event.preventDefault(); setMessage('')
     if (!validEmail(email)) return setMessage('Enter a valid email address.')
@@ -37,12 +43,17 @@ export function LoginPage() {
     <div className="auth-options"><label className="remember-option"><input type="checkbox" checked={remember} onChange={e => setRemember(e.target.checked)} /><span>Remember me</span></label><button type="button" className="auth-link-button" onClick={() => setMessage('Enter your email and password to continue with your demo account.')}>Forgot password?</button></div>
     {message && <div className="auth-message" role="alert">{message}</div>}
     <button className="auth-submit" type="submit" disabled={pending || loading}>{pending ? 'Logging in…' : 'Log in'}</button>
-  </form><p className="auth-switch">Don’t have an account? <a href="/signup">Sign up</a></p></AuthLayout>
+  </form><div className="auth-divider"><span>or continue with</span></div><GoogleSignInButton onCredential={continueWithGoogle} onError={setMessage} /><p className="auth-switch">Don’t have an account? <a href="/signup">Sign up</a></p></AuthLayout>
 }
 
 export function SignupPage() {
-  const { signUp, loading } = useAuth()
+  const { signUp, signInWithGoogle, loading } = useAuth()
   const [name, setName] = useState(''), [email, setEmail] = useState(''), [password, setPassword] = useState(''), [confirm, setConfirm] = useState(''), [role, setRole] = useState(() => new URLSearchParams(window.location.search).get('role') === 'recruiter' ? 'recruiter' : 'job_seeker'), [terms, setTerms] = useState(false), [show, setShow] = useState(false), [showConfirm, setShowConfirm] = useState(false), [message, setMessage] = useState(''), [pending, setPending] = useState(false)
+  async function continueWithGoogle(credential) {
+    const { error } = await signInWithGoogle({ credential, role })
+    if (error) throw error
+    window.location.replace('/dashboard')
+  }
   async function submit(event) {
     event.preventDefault(); setMessage('')
     if (name.trim().length < 2) return setMessage('Enter your full name to continue.')
@@ -68,5 +79,5 @@ export function SignupPage() {
     <label className="remember-option terms-option"><input type="checkbox" checked={terms} onChange={e => { setTerms(e.target.checked); setMessage('') }} /><span>I agree to the Terms &amp; Conditions</span></label>
     {message && <div className="auth-message" role="alert">{message}</div>}
     <button className="auth-submit" type="submit" disabled={pending || loading}>{pending ? 'Creating account…' : 'Create account'}</button>
-  </form><p className="auth-switch">Already have an account? <a href="/login">Log in</a></p></AuthLayout>
+  </form><div className="auth-divider"><span>or continue with</span></div><GoogleSignInButton onCredential={continueWithGoogle} onError={setMessage} /><p className="auth-switch">Already have an account? <a href="/login">Log in</a></p></AuthLayout>
 }
