@@ -1,21 +1,89 @@
-# HireFlow job portal
+# HireFlow – Smart Job Portal Management System
 
-HireFlow is a frontend-only React job portal demo. It includes a public landing page, local demo login/signup, and dashboard pages for jobs, companies, candidates, recruiters, and applications. Login and signup open the dashboard using bundled sample data; no backend or environment configuration is required.
+HireFlow is a modern job portal management platform built to connect job seekers, recruiters, and companies through a unified application.
 
-Routes: `/` landing, `/login`, `/signup`, `/dashboard`, `/jobs`, `/companies`, `/candidates`, `/recruiters`, `/applications`, `/reports`, and `/settings`.
+## Features
 
-Demo user profiles and the active session are stored in the browser. Dashboard interactions and sample records are for demonstration and do not sync to a server.
+- Modern, responsive dashboard and landing page.
+- Google Sign-In authentication.
+- User login and registration.
+- Job listings and management.
+- Company and candidate management.
+- Recruiter dashboard.
+- Application tracking.
+- Reports and settings.
+- Backend API integration.
 
-## Run locally
+## Technology Stack
 
-Requires Node.js 20.19+ or 22.12+ and npm.
+**Frontend**
+- React.js
+- Vite
+- JavaScript
+- CSS
 
-```powershell
-Copy-Item .env.example .env.local
-npm.cmd ci
-npm.cmd run dev
+**Backend**
+- Node.js
+- Express.js
+- REST APIs
+
+**Authentication**
+- Google OAuth / Google Sign-In
+
+## Project Structure
+
+- `src/` – React frontend
+- `src/components/` – Reusable components
+- `src/context/` – Authentication context
+- `src/services/` – API and authentication services
+- `backend/` – Backend application
+- `API_ENDPOINTS.md` – API documentation
+- `AUTH.md` – Authentication documentation
+
+## Getting Started
+
+### 1. Install frontend dependencies
+
+```bash
+npm install
 ```
 
-Open the local URL printed by Vite (usually http://localhost:5173).
+### 2. Configure environment variables
 
-Build for production with `npm.cmd run build`; use `npm.cmd run preview` to preview the generated static site.
+Create a `.env.local` file using `.env.example` and configure the required variables.
+
+### 3. Start the frontend
+
+```bash
+npm run dev
+```
+
+### 4. Start the backend
+
+Navigate to the backend directory:
+
+```bash
+cd backend
+npm install
+npm start
+```
+
+Configure the backend environment variables using `backend/.env.example`.
+
+## Documentation
+
+Refer to the following files for additional details:
+
+- `API_ENDPOINTS.md`
+- `API_REQUIREMENTS.md`
+- `API_SCHEMA_MAPPING.md`
+- `AUTH.md`
+- `deployment.md`
+
+## Deployment
+
+Frontend deployment is supported through Vercel. Backend deployment requires a separately configured hosting environment.
+
+---
+
+Developed as a Job Portal Management System academic project.
